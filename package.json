@@ -1,0 +1,23 @@
+{
+  "name": "simulador-caja-registradora",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@phosphor-icons/web": "2.1.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.4.19",
+    "playwright": "1.56.1"
+  }
+}

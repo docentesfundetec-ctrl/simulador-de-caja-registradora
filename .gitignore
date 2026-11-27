@@ -1,0 +1,6 @@
+node_modules/
+.local-backup/
+.upstream/
+test-results/
+*.pdf
+simulador caja.txt
